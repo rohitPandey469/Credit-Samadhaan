@@ -1,0 +1,161 @@
+:root {
+  font-family: Arial, sans-serif;
+  color: #202b3c;
+  background: #f6f7f9;
+  font-weight: 400;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.calculator {
+  width: min(100% - 32px, 720px);
+  margin: 72px auto;
+}
+
+.page-header {
+  margin-bottom: 28px;
+}
+
+h1,
+h2,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  margin-bottom: 10px;
+  color: #172235;
+  letter-spacing: -0.8px;
+}
+
+.calculator-card {
+  overflow: hidden;
+  border: 1px solid #e1e5eb;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgb(22 34 53 / 5%);
+}
+
+.form-section {
+  padding: 28px;
+}
+
+h2 {
+  margin-bottom: 22px;
+  color: #253247;
+  font-size: 18px;
+}
+
+.fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px 16px;
+}
+
+.field {
+  min-width: 0;
+}
+
+.field label {
+  display: block;
+  margin-bottom: 8px;
+  color: #465368;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.field input {
+  width: 100%;
+  height: 46px;
+  padding: 0 12px;
+  border: 1px solid #ccd3dd;
+  border-radius: 6px;
+  outline: none;
+  color: #202b3c;
+  background: #fff;
+  transition: all 120ms ease;
+}
+
+.field input:focus {
+  border-color: #337c75;
+  box-shadow: 0 0 0 3px rgb(51 124 117 / 14%);
+}
+
+.field input[aria-invalid='true'] {
+  border-color: #bb3d3d;
+}
+
+.error {
+  margin: 6px 0 0;
+  color: #a52e2e;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.results {
+  padding: 24px 28px;
+  border-top: 1px solid #e1e5eb;
+  background: #f8fafb;
+}
+
+.result-label {
+  margin-bottom: 7px;
+  color: #526074;
+  font-size: 14px;
+}
+
+.emi-value {
+  margin-bottom: 22px;
+  color: #21685f;
+  font-weight: 700;
+  letter-spacing: -0.6px;
+}
+
+.result-secondary {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding-top: 16px;
+  border-top: 1px solid #e1e5eb;
+  color: #526074;
+  font-size: 14px;
+}
+
+.result-secondary strong {
+  color: #253247;
+}
+
+.result-note {
+  margin: 14px 0 0;
+  color: #a52e2e;
+  font-size: 13px;
+}
+
+@media (max-width: 560px) {
+  .calculator {
+    margin: 40px auto;
+  }
+
+  .form-section,
+  .results {
+    padding: 22px 18px;
+  }
+
+  .fields {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}
